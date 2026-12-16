@@ -5,19 +5,19 @@ class Graft < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/404khai/graft/releases/download/v0.2.1/graft-0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "ed0db2a695bbd084cfeee9a6ba27e612a30a2339edeaf4f3b8a89e4ae6774c9d"
+      url "https://github.com/404khai/graft/releases/download/v0.3.0/graft-0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "133fc6d6462375ad9a4e44e9c21fc6c5f23ec5ae2fc3b404ea718da39f7c5116"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/404khai/graft/releases/download/v0.2.1/graft-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b7b77e3a675911eda40ad100921e3ad5d463bf5d6e6be2f8727b22b6bc34af3e"
+      url "https://github.com/404khai/graft/releases/download/v0.3.0/graft-0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9f5d4c726de975797b7b77f7c5d847a3d18481f0fab483f7037d1b40ff6521d6"
     end
     on_arm do
-      url "https://github.com/404khai/graft/releases/download/v0.2.1/graft-0.2.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fed755ce65ac47cadab0f2ea895d280cf934a8e0c782546e17b504a67fb6a701"
+      url "https://github.com/404khai/graft/releases/download/v0.3.0/graft-0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "71cc50539c9a2e3e2f8004a4f85a05ba8617fd4b1f918fdb103c5a388960f556"
     end
   end
 
